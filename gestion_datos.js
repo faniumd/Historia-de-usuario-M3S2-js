@@ -1,6 +1,6 @@
 const Ojbsproductos = [ {id: 20, nombre: 'tv', precio: 3000000},
-                    { id: 30, nombre: 'cama', precio: 2000000},
-                    { id: 50, nombre: 'meza', precio: 1000000}
+                    { id: 30, nombre: 'cama',  precio: 2000000},
+                    { id: 50, nombre: 'meza',  precio: 1000000}
 
 
 ];
